@@ -1,117 +1,181 @@
-<html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Hoja de Vida - Winter Povea</title>
-  <!-- Enlace al archivo CSS externo -->
+  <title>CV — Winter Manuel Povea Bravo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="Estilo.css">
 </head>
 <body>
-  <div class="container">
-    <!-- CABECERA -->
-    <header class="header">
-      <div class="photo">
-        <!-- Reemplaza 'foto.jpg' por el archivo de tu foto en la misma carpeta -->
-        <img src="fotito.jpg" alt="Foto personal">
+  <div class="toolbar no-print">
+    <button onclick="window.print()" class="btn-print">🖨️ Exportar / Guardar PDF</button>
+  </div>
+
+  <div class="cv-wrapper">
+    <!-- BARRA LATERAL IZQUIERDA -->
+    <aside class="sidebar">
+      <div class="profile-block">
+        <div class="photo">
+          <img src="fotito.jpg" alt="Winter Manuel Povea Bravo">
+        </div>
+        <h1>Winter Manuel<br>Povea Bravo</h1>
+        <p class="role">Desarrollador de Software en Formación</p>
+        <p class="location">📍 Manta, Manabí, Ecuador</p>
       </div>
-      <div class="personal">
-        <h1>Winter Manuel Povea Bravo</h1>
-        <p class="muted">Ingeniero en TIC • 20 años • Manta, Ecuador</p>
-        <div class="contact">
-          <span class="pill">📞 +593 93 953 0916</span>
-          <span class="pill">✉️ bravopwinter@gmail.com</span>
-          <span class="pill">🌐 github.com/WinterPovea</span>
+
+      <div class="side-section">
+        <h3>Contacto</h3>
+        <ul class="contact-list">
+          <li><a href="tel:+593939530916">📞 +593 93 953 0916</a></li>
+          <li><a href="mailto:bravopwinter@gmail.com">✉️ bravopwinter@gmail.com</a></li>
+          <li><a href="https://github.com/WinterPovea" target="_blank" rel="noopener">💻 github.com/WinterPovea</a></li>
+        </ul>
+      </div>
+
+      <div class="side-section">
+        <h3>Stack Tecnológico</h3>
+        
+        <div class="skill-group">
+          <span class="skill-label">Lenguajes</span>
+          <div class="tags">
+            <span class="tag">Go (Golang)</span>
+            <span class="tag">Kotlin</span>
+            <span class="tag">Dart</span>
+            <span class="tag">TypeScript / JS</span>
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">Web, Móvil y Multimedia</span>
+          <div class="tags">
+            <span class="tag">Vue.js</span>
+            <span class="tag">Flutter</span>
+            <span class="tag">Jetpack Compose</span>
+            <span class="tag">Remotion</span>
+            <span class="tag">HTML5 / CSS3</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">Datos y Backend</span>
+          <div class="tags">
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">SQLite (Room)</span>
+            <span class="tag">Supabase</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">APIs REST</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">Redes, Linux y Seguridad</span>
+          <div class="tags">
+            <span class="tag">Linux (Ubuntu/CentOS)</span>
+            <span class="tag">pfSense</span>
+            <span class="tag">UniFi Networks</span>
+            <span class="tag">Auditoría Básica TI</span>
+            <span class="tag">Git / GitHub</span>
+          </div>
         </div>
       </div>
-    </header>
 
-    <div class="main">
-      <!-- NAVEGACIÓN/ÍNDICE LATERAL -->
-      <nav>
-        <ul>
-          <li><a href="#estudios">Estudios Realizados</a></li>
-          <li><a href="#experiencia">Experiencia Laboral</a></li>
-          <li><a href="#capacitaciones">Capacitaciones</a></li>
-          <li><a href="#referencias">Referencias</a></li>
-        </ul>
-      </nav>
+      <div class="side-section">
+        <h3>Idiomas</h3>
+        <p class="side-text"><strong>Español:</strong> Nativo</p>
+        <p class="side-text"><strong>Inglés:</strong> Intermedio (B1 — Lectura técnica y documentación)</p>
+      </div>
+    </aside>
 
-      <!-- CONTENIDO PRINCIPAL -->
-      <main>
-        <section id="estudios" class="card">
-          <h2>Estudios Realizados</h2>
-          <div class="list-item">
-            <div class="job-title">Educación Básica - Escuela José Peralta</div>
-            <div class="small">2011 — 2017 | Manta, Ecuador</div>
-          </div>
-          <div class="list-item">
-            <div class="job-title">Bachillerato en Ciencias - Unidad Educativa Fiscal "4 de Noviembre"</div>
-            <div class="small">2017 — 2022 | Manta, Ecuador</div>
-          </div>
-          <div class="list-item">
-            <div class="job-title">Ingeniería Tecnologias de la Información - Universidad Laica Eloy Alfaro de Manabí "ULEAM"</div>
-            <div class="small">2023 — 2027 | Manta, Ecuador</div>
-            <p class="muted">En Proceso</p>
-          </div>
-        </section>
+    <!-- CONTENIDO PRINCIPAL DERECHO -->
+    <main class="main-content">
+      <section class="section">
+        <h2>Perfil Profesional</h2>
+        <p class="summary">
+          Estudiante de 7.º semestre de <strong>Ingeniería en Tecnologías de la Información (ULEAM)</strong> orientado al desarrollo de software Web, Móvil y Backend. Cuento con experiencia práctica construyendo aplicaciones con arquitectura limpia en <strong>Go, Vue.js, Kotlin y Flutter</strong>, gestión de bases de datos relacionales y generación de video programático con <strong>Remotion</strong>. Busco aportar soluciones eficientes, integración de sistemas y soporte técnico en entornos empresariales y plataformas CRM.
+        </p>
+      </section>
 
-        <section id="experiencia" class="card">
-          <h2>Experiencia Laboral</h2>
-          <div class="list-item">
-            <div class="job-title">Desarrollador Junior</div>
-            <div class="small">2024 — Presente | Manta</div>
-            <p class="muted">Responsabilidades: desarrollo de funcionalidades, mantenimiento, trabajo con base de datos PostgreSQL.</p>
-          </div>
-          <div class="list-item">
-            <div class="job-title">Asistente de Soporte</div>
-            <div class="small">Ago 2023 — Feb 2024 | Manta</div>
-            <p class="muted">Responsabilidades: atención al cliente, resolución de incidentes, documentación de procesos.</p>
-          </div>
-        </section>
+      <section class="section">
+        <h2>Proyectos Técnicos Destacados</h2>
 
-        <section id="capacitaciones" class="card">
-          <h2>Capacitaciones</h2>
-          <ul class="muted" style="margin-top:8px;list-style:disc;padding-left:18px">
-            <li>Curso de Linux — Plataforma Cisco Network Academy (2024)</li>
-            <li>Curso de Ingles Nivel B1  — Rosetta Stone (2024)</li>
+        <article class="item">
+          <div class="item-header">
+            <h3>Automatización y Video Programático con Remotion</h3>
+            <span class="badge">React • TypeScript • TTS</span>
+          </div>
+          <p class="item-desc">
+            Desarrollo de flujos automatizados para la producción de videos técnicos mediante código utilizando el motor <strong>Remotion</strong>. Integración de renderizado programático, sincronización de audio con síntesis de voz (TTS) y composición visual dinámica, optimizando tiempos de edición y estandarizando formatos multimedia.
+          </p>
+        </article>
+
+        <article class="item">
+          <div class="item-header">
+            <h3>ULEAM Go Map — Navegación Universitaria Offline</h3>
+            <span class="badge">Kotlin • Jetpack Compose • Algoritmo A*</span>
+          </div>
+          <p class="item-desc">
+            Diseño y desarrollo de una aplicación móvil Android <em>offline-first</em> para el cálculo de rutas óptimas dentro del campus universitario mediante el algoritmo de búsqueda A*. Implementación bajo arquitectura MVVM con persistencia local y exhibición en feria tecnológica institucional.
+          </p>
+        </article>
+
+        <article class="item">
+          <div class="item-header">
+            <h3>Plataforma de Gestión de Servicios y Tareas Multi-rol</h3>
+            <span class="badge">Flutter • Supabase • PostgreSQL</span>
+          </div>
+          <p class="item-desc">
+            Construcción de aplicaciones multiplataforma con autenticación de usuarios, gestión de colas de atención por roles, consumo de APIs y sincronización en tiempo real con bases de datos PostgreSQL.
+          </p>
+        </article>
+      </section>
+
+      <section class="section">
+        <h2>Experiencia Pre-Profesional</h2>
+
+        <article class="item">
+          <div class="item-header">
+            <h3>Pasante de Infraestructura y Redes — Prácticas I</h3>
+            <span class="date">Sep 2026 — Dic 2026</span>
+          </div>
+          <p class="institution">Universidad Laica Eloy Alfaro de Manabí (ULEAM) • Manta</p>
+          <ul class="bullet-list">
+            <li>Levantamiento de inventario técnico, diagnóstico y resolución de incidencias en puntos de acceso inalámbricos (Ubiquiti UniFi) y cableado estructurado en facultades.</li>
+            <li>Soporte operativo de conectividad y documentación técnica de la infraestructura de red institucional.</li>
           </ul>
-        </section>
+        </article>
+      </section>
 
-        <section id="referencias" class="card">
-          <h2>Referencias Personales</h2>
-          <table>
-            <thead>
-              <tr>
-                <th>Nombre</th>
-                <th>Cargo / Profesión</th>
-                <th>Teléfono</th>
-                <th>Correo electrónico</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>María López</td>
-                <td>Coordinadora de Proyectos</td>
-                <td>+593 99 111 2543</td>
-                <td>maria.lopez@gmail.com</td>
-              </tr>
-              <tr>
-                <td>José Pérez</td>
-                <td>Profesor</td>
-                <td>+593 96 993 2110</td>
-                <td>jose.perez@gmail.com</td>
-              </tr>
-              <tr>
-                <td>Ana Torres</td>
-                <td>Supervisor</td>
-                <td>+593 95 768 4208</td>
-                <td>ana.torres@gmail.com</td>
-              </tr>
-            </tbody>
-          </table>
-        </section>
+      <section class="section">
+        <h2>Formación Académica</h2>
+
+        <article class="item">
+          <div class="item-header">
+            <h3>Ingeniería en Tecnologías de la Información</h3>
+            <span class="date">2023 — Presente (7.º Semestre)</span>
+          </div>
+          <p class="institution">Universidad Laica Eloy Alfaro de Manabí (ULEAM) • Manta, Ecuador</p>
+          <p class="item-desc">Formación en Ingeniería de Software, Desarrollo Web y Móvil, Administración de Servidores Linux, Redes y Auditoría de Seguridad Informática.</p>
+        </article>
+      </section>
+
+      <section class="section">
+        <h2>Capacitaciones y Participación Técnica</h2>
+        <ul class="bullet-list">
+          <li><strong>Administración y Fundamentos de Linux</strong> — Cisco Networking Academy (2024)</li>
+          <li><strong>Congreso Internacional ICLSET 2026</strong> — Participación académica y tecnológica, ULEAM (2026)</li>
+          <li><strong>Comunidad Kotlin & Desarrollo Manta</strong> — Asistencia a encuentros técnicos sobre desarrollo móvil y arquitectura moderna (2026)</li>
+        </ul>
+      </section>
+
+      <footer class="cv-footer">
+        <p>Referencias académicas y profesionales disponibles a solicitud.</p>
+      </footer>
+    </main>
   </div>
 </body>
 </html>
-
