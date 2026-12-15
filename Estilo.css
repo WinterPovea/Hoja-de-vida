@@ -305,3 +305,14 @@ body {
     padding: 20px 24px;
   }
 }
+
+.project-link {
+  color: var(--text-main);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.project-link:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
